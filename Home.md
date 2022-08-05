@@ -9,6 +9,11 @@ With this plugin, you can:
     * Output the custom bindings as serializable dictionary format
     * "Duplicate keys" detection; if rebind causes one key bound to two actions, the plugin will try to swap the binds between them instead
 
+Current limitations include the following, which may be addressed later:
+
+* It is built with only the keyboard control scheme in mind.
+* Only "Press, Hold and Release" actions are recognized.
+
 # Documentation
 
-* [Quickstart](quickstart)
+* [Installation](Installation)
