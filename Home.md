@@ -16,5 +16,5 @@ Current limitations include the following, which may be addressed later:
 
 # Documentation
 
-* [Main idea](Main Idea)
+* [Main idea](Main-Idea)
 * [Installation](Installation)
